@@ -1,8 +1,8 @@
-# Progress Quest: Continuum — Engineering Portfolio
+# Progress Quest: Continuum — Architecture & Engineering
 
 **A local-first desktop product combining deterministic game simulation, personal productivity, reading and audio tools. Built with Rust.**
 
-Progress Quest: Continuum is an independent, Linux-first, cross-platform reimplementation of the original Progress Quest. The product extends the idle RPG with a companion workspace for notes, habits, reading, time management, audio playback and music creation. The engineering challenge is to support these independent activities in one long-running application without compromising responsiveness or the integrity of personal data.
+Progress Quest: Continuum is an independent, cross-platform reimplementation of the original Progress Quest. The product extends the idle RPG with a companion workspace for notes, habits, reading, time management, audio playback and music creation. The engineering challenge is to support these independent activities in one long-running application without compromising responsiveness or the integrity of personal data.
 
 This repository is a technical companion to the product. It presents selected architecture decisions, measured engineering results and development practices; it is not the application source repository.
 
