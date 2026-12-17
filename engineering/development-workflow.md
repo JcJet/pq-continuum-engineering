@@ -1,6 +1,6 @@
 # Development workflow
 
-[Portfolio home](../README.md) · [Architecture governance](architecture-governance.md) · [Repository knowledge management](knowledge-management.md) · [Testing and validation](testing-and-validation.md)
+[Project overview](../README.md) · [Architecture governance](architecture-governance.md) · [Repository knowledge management](knowledge-management.md) · [Testing and validation](testing-and-validation.md)
 
 ## Engineering responsibility
 

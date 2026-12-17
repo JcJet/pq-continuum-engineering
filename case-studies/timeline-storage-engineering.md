@@ -1,6 +1,6 @@
 # Timeline Analyzer: long-horizon storage and write amplification
 
-[Portfolio home](../README.md) · [System overview](../architecture/system-overview.md) · [Timeline screenshot](../assets/README.md#timeline-analyzer)
+[Project overview](../README.md) · [System overview](../architecture/system-overview.md) · [Timeline screenshot](../assets/README.md#timeline-analyzer)
 
 **Focus:** workload-driven storage design, indexed queries, controlled experiments and durability-preserving optimization.
 
@@ -24,6 +24,8 @@ Historical v2456 storage-lab results for 32-segment chunks (warm workload):
 | Complete warm workload | 675 ms | 685 ms |
 | Filesystem objects | 5 | 5 |
 
+![Warm point lookup and random seek medians for the 1- and 100-year synthetic storage fixtures](../assets/charts/timeline-warm-lookup.svg)
+
 These are storage fixtures, not a 100-year gameplay simulation or a guarantee of cold latency. The adjacent-read plan still used a temporary ordering B-tree; that index was corrected in the next lab revision. A separate production diagnostic (v2478, then-current schema) recorded 100-year point p95 of 16.5 ms on the first connection versus 7 µs warm and 10 µs reopened, with actual storage reads only in the first phase. It did not flush the OS page cache.
 
 ## A second problem: expensive durable publication
@@ -40,6 +42,8 @@ The separate v2971 Balanced 100-year research confirmation allowed the new batch
 | Writes / final allocated database | 3.56× | 2.84× |
 | Partial-tail replacements | 2,228 | 655 |
 | Peak WAL | 1.01 MB | 4.81 MB |
+
+![Physical bytes written: old publication policy and combined candidate](../assets/charts/timeline-physical-writes.svg)
 
 Physical writes fell **20.45%** and partial-tail replacements **70.60%**. The trade-offs were real: more publication transactions, higher peak WAL and 16.49% more observed storage reads. Elapsed time was not treated as causal evidence because the host was concurrently used.
 

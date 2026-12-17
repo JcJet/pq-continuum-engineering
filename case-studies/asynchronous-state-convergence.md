@@ -2,7 +2,7 @@
 
 **Focus:** concurrency, state ownership, latency, allocation profiling, regression control.
 
-[Portfolio home](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md) · [Synth screenshot](../assets/README.md#music-composition)
+[Project overview](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md) · [Synth screenshot](../assets/README.md#music-composition)
 
 ## Problem
 
@@ -20,7 +20,7 @@ flowchart LR
       B3 --> B4["UI projection"]
     end
     subgraph After["After: one accepted owner"]
-      A1["Bounded query transport"] -->|Qualified completion| A2["Product owner"]
+      A1["Bounded query transport"] -->|Result with request identity| A2["Product owner"]
       A2 --> A3["UI projection"]
       A2 -.->|Current demand| A1
     end
@@ -50,6 +50,8 @@ The accepted final comparison used five paired native rounds on identical target
 | Allocations per 1,000 ticks | 19,000 | 0 |
 | Requested allocation bytes per 1,000 ticks | 37,168,000 | 0 |
 | Admissions for identical demand | 128 | 1 |
+
+![Measured Synth idle-path allocation counts before and after the ownership refactor](../assets/charts/synth-idle-allocations.svg)
 
 The final same-revision large blocked-detail release measured **1.115 ms median**, with **1.093 ms paired additional latency** against the comparison baseline and **zero additional reads**. The existing 50 ms review threshold was not relaxed. Reference and preset residency bounds were preserved.
 

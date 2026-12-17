@@ -1,6 +1,6 @@
 # Testing and validation
 
-[Portfolio home](../README.md) · [Development workflow](development-workflow.md) · [Architecture governance](architecture-governance.md)
+[Project overview](../README.md) · [Development workflow](development-workflow.md) · [Architecture governance](architecture-governance.md)
 
 ## Distinct evidence layers
 
@@ -14,7 +14,7 @@ A source tree can be structurally consistent yet fail to compile. A compiling bi
 | Interactive smoke | Observe actual visual and behavioral outcomes | Exhaustive correctness or performance |
 | Benchmarks | Measure defined operations under a controlled workload | Whole-product performance or unrelated configurations |
 
-Checks should start with the affected subsystem. Broader workspace and specialized qualification gates are appropriate for cross-cutting changes and larger integration boundaries. A blocked or interrupted step is distinct from PASS. An earlier result retains its original identity and is not relabeled as a new run. Linux is the primary native validation platform; Windows evidence has its own scope.
+Checks should start with the affected subsystem. Broader workspace and specialized qualification gates are appropriate for cross-cutting changes and larger integration boundaries. A blocked or interrupted step is distinct from PASS. An earlier result retains its original identity and is not relabeled as a new run. Linux is the primary development and validation platform; Windows evidence has its own scope. The [build and distribution overview](build-and-distribution.md) describes the configured continuous integration checks and the separate platform qualification process.
 
 ## Revision-specific validation
 
@@ -36,4 +36,4 @@ Automated smoke preparation may create a disposable scenario and collect logs. I
 
 ## Public evidence and limitations
 
-This portfolio reports selected results with workload and scope, and distinguishes historical acceptance from the current architecture. Raw proprietary logs, internal source history and user data remain private. An external reader can assess the reported methods, measurements and trade-offs, but cannot independently rerun the closed-source product's native gates from this repository alone. The portfolio does not claim that every workload or platform has been qualified, or that a public release pipeline has been completed.
+This repository reports selected results with workload and scope, and distinguishes historical acceptance from the current architecture. Raw proprietary logs, internal source history and user data remain private. An external reader can assess the reported methods, measurements and trade-offs, but cannot independently rerun the closed-source product's native gates from this repository alone. This repository does not claim that every workload or platform has been qualified, or that a public release pipeline has been completed.

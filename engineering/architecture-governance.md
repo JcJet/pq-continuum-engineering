@@ -1,6 +1,6 @@
 # Architecture governance
 
-[Portfolio home](../README.md) · [Development workflow](development-workflow.md) · [Repository knowledge management](knowledge-management.md) · [Testing and validation](testing-and-validation.md)
+[Project overview](../README.md) · [Development workflow](development-workflow.md) · [Repository knowledge management](knowledge-management.md) · [Testing and validation](testing-and-validation.md)
 
 ## The problem: local success, global drift
 

@@ -1,6 +1,6 @@
 # Persistence and concurrency
 
-[Portfolio home](../README.md) · [System overview](system-overview.md)
+[Project overview](../README.md) · [System overview](system-overview.md)
 
 ## Durable data and transient state
 
@@ -38,6 +38,6 @@ This policy does not promise constant resource use for every operation. A strict
 
 Background tasks have explicit owners. Accepted work is either completed, cancelled safely, or drained according to its contract. A runtime being replaced must not block an interactive frame while joining a worker. Hidden or nonvisual application progress can advance retained work and safe shutdown without depending on a paint frame.
 
-Cross-domain operations use durable identities and evidence to coordinate owner-native steps. Destructive restore requires verified incoming material, rollback evidence, quiescence and fresh reopen proofs; an operation cannot be declared complete from filename presence alone. For the concrete recovery protocol, see [Crash-consistent backup and restore](../case-studies/crash-safe-backup-restore.md).
+Cross-domain operations use durable identities and evidence to coordinate domain-specific steps. Destructive restore requires verified incoming material, rollback evidence, quiescence and fresh reopen proofs; an operation cannot be declared complete from filename presence alone. For the concrete recovery protocol, see [Crash-consistent backup and restore](../case-studies/crash-safe-backup-restore.md).
 
 The boundaries are engineering invariants rather than a claim that every possible implementation defect has been eliminated. Source guardrails and native qualification check specific contracts; new workloads and platforms require their own evidence.

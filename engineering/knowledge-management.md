@@ -1,6 +1,6 @@
 # Repository knowledge management
 
-[Portfolio home](../README.md) · [Development workflow](development-workflow.md) · [Architecture governance](architecture-governance.md)
+[Project overview](../README.md) · [Development workflow](development-workflow.md) · [Architecture governance](architecture-governance.md)
 
 ## A source-controlled knowledge base
 

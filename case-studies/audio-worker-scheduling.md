@@ -1,6 +1,6 @@
 # Physical audio synthesis: selecting a scheduling policy under load
 
-[Portfolio home](../README.md) · [System overview](../architecture/system-overview.md) · [Physical sound modeling](physical-sound-modeling.md)
+[Project overview](../README.md) · [System overview](../architecture/system-overview.md) · [Physical sound modeling](physical-sound-modeling.md)
 
 **Focus:** concurrency, real-time resource trade-offs, experimental design and explicit overload behavior.
 

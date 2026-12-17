@@ -1,6 +1,6 @@
 # Preserving gameplay semantics in a legacy reimplementation
 
-[Portfolio home](../README.md) · [System overview](../architecture/system-overview.md) · [Classic gameplay screenshot](../assets/README.md#classic-idle-rpg)
+[Project overview](../README.md) · [System overview](../architecture/system-overview.md) · [Classic gameplay screenshot](../assets/README.md#classic-idle-rpg)
 
 **Focus:** behavioral compatibility, deterministic replay, incomplete historical data and domain modeling.
 

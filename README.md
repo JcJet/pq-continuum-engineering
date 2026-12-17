@@ -10,7 +10,7 @@ This repository is a technical companion to the product. It presents selected ar
 
 [![Continuum desktop workspace with audio player, habits, timers, statistics and time controls](assets/screenshots/productivity-workspace.webp)](assets/README.md)
 
-[**View the product gallery**](assets/README.md) — six screenshots, including the classic RPG, Timeline Analyzer, music editor, physical instrument and Reader.
+[**View the product gallery**](assets/README.md) — screenshots of gameplay, timeline analysis, productivity, reading, music creation and customization.
 
 **Steam page:** link to be added · **Product video:** link to be added
 
@@ -43,7 +43,7 @@ flowchart TD
     APP --> DATA
     APP --> MEDIA
     APP --> COORD
-    COORD -.->|Coordinate owner-native operations| OWNERS
+    COORD -.->|Coordinate domain-specific operations| OWNERS
     SIM --> SIMDB
     DATA --> DATADB
     MEDIA --> MEDIADB
@@ -77,6 +77,7 @@ For a quick technical review, start with the Timeline storage, backup/recovery a
 | [Audio worker scheduling](case-studies/audio-worker-scheduling.md) | Measured comparison of dedicated, fixed-lane and hybrid workers; rejection of a more complex scheduling policy |
 | [Asynchronous state convergence](case-studies/asynchronous-state-convergence.md) | Removing redundant accepted state; a latency regression caught before acceptance |
 | [Physical sound modeling](case-studies/physical-sound-modeling.md) | Published model equations, numerical reductions, musical calibration and evidence-based stopping criteria |
+| [Unified multimedia notebooks](case-studies/unified-multimedia-notebooks.md) | Shared note ownership, independent audio audition, consistent edits and bounded cross-domain queries |
 
 The cases span early architecture and research through the current development checkpoint. Each describes constraints, trade-offs, verification and remaining limitations.
 
@@ -90,13 +91,14 @@ As an independent software developer, I am responsible for product design, syste
 | [Architecture governance](engineering/architecture-governance.md) | Architectural drift, enforceable invariants and audit-driven convergence |
 | [Repository knowledge management](engineering/knowledge-management.md) | Canonical technical knowledge and focused subsystem documentation |
 | [Testing and validation](engineering/testing-and-validation.md) | Native tests, qualification, benchmark integrity and human acceptance |
+| [Build and distribution](engineering/build-and-distribution.md) | Continuous integration, Linux and Windows packages, and platform-specific validation |
 
 ## Technology Stack
 
-Rust (Cargo workspace, pinned toolchain), egui/eframe, SQLite through rusqlite, native audio/media components and Python verification tooling. Linux is the primary native validation platform; Windows qualification is tracked independently.
+Rust (Cargo workspace, pinned toolchain), egui/eframe, SQLite through rusqlite, native audio/media components and Python verification tooling. Linux is the primary development and validation platform. Windows has separate native build and qualification paths.
 
 ## Scope and Attribution
 
-This repository documents the product architecture as of December 2026. Case-study measurements retain their original scope and tested revision. The product is currently in pre-release development.
+This repository describes the December 2026 architecture (development revision v4535). Case-study measurements retain their original scope and tested revision. The product is in pre-release development; the configured CI and packaging workflows do not establish release readiness on their own.
 
 The original Progress Quest v6.4 and its content are credited to Eric Fredricksen and distributed under the MIT license. Continuum is an independent reimplementation. This documentation repository does not distribute the product source, internal history, user profile files or build artifacts. See the [documentation license](LICENSE); its scope does not include product source or screenshot assets.

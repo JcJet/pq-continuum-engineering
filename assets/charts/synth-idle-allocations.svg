@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" aria-labelledby="title desc">
+<title id="title">Allocations in the Synth idle path</title>
+<desc id="desc">v4467 vs v4473 · targeted native comparison · 1,000 ticks. Before: 19,000; After: 0. Zero in this measured idle path, not zero allocations across the application.</desc>
+<rect width="920" height="354" rx="12" fill="#ffffff" stroke="#d5d9de"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#22303e">
+<text x="24" y="33" font-weight="bold" font-size="23">Allocations in the Synth idle path</text>
+<text x="24" y="61" font-size="15" fill="#536271">v4467 vs v4473 · targeted native comparison · 1,000 ticks</text>
+<path d="M 240.00 100 V 258" stroke="#dfe4ea"/>
+<text x="240.00" y="282" text-anchor="middle" font-size="13" fill="#536271">0</text>
+<path d="M 372.95 100 V 258" stroke="#dfe4ea"/>
+<text x="372.95" y="282" text-anchor="middle" font-size="13" fill="#536271">5,000</text>
+<path d="M 505.91 100 V 258" stroke="#dfe4ea"/>
+<text x="505.91" y="282" text-anchor="middle" font-size="13" fill="#536271">10,000</text>
+<path d="M 638.86 100 V 258" stroke="#dfe4ea"/>
+<text x="638.86" y="282" text-anchor="middle" font-size="13" fill="#536271">15,000</text>
+<path d="M 771.82 100 V 258" stroke="#dfe4ea"/>
+<text x="771.82" y="282" text-anchor="middle" font-size="13" fill="#536271">20,000</text>
+<text x="226" y="139.0" text-anchor="end" font-size="15">Before</text>
+<rect x="240" y="113" width="505.23" height="42" rx="3" fill="#3a638b"/>
+<text x="754.23" y="139.0" font-weight="bold" font-size="15">19,000</text>
+<text x="226" y="207.0" text-anchor="end" font-size="15">After</text>
+<text x="249.00" y="207.0" font-weight="bold" font-size="15">0</text>
+<path d="M 240 258 H 825" stroke="#8896a3"/>
+<text x="532.50" y="305" text-anchor="middle" font-size="14">Allocation count per 1,000 ticks</text>
+<text x="24" y="337" font-size="13" fill="#536271">Zero in this measured idle path, not zero allocations across the application.</text>
+</g></svg>

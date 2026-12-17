@@ -1,6 +1,6 @@
 # System overview
 
-[Portfolio home](../README.md) · [Persistence and concurrency](persistence-and-concurrency.md)
+[Project overview](../README.md) · [Persistence and concurrency](persistence-and-concurrency.md)
 
 ## Context and design drivers
 
@@ -14,8 +14,8 @@ The architecture prioritizes deterministic game behavior, responsive interaction
 | --- | --- | --- |
 | Gameplay | Rules, causal event ordering, portable character semantics, deterministic computation | Independent of UI and platform services |
 | Simulation and timeline | Resident character engines, historical reconstruction and timeline analysis/storage | One mutable engine per resident character; UI does not own it |
-| Productivity and Reader | Notes, habits, library, reading progress and other user-authored state | Domain-specific data and persistence contracts |
-| Player and Synth | Media catalogs, playback, authored music and audio processing | Device policy at the application boundary; retained work and bounded data flow |
+| Productivity and Reader | Notes, habits, library, reading progress and unified multimedia notebooks | Domain-specific data and persistence contracts |
+| Player and Synth | Media catalogs, playback, independent notebook audition, authored music and audio processing | Device policy at the application boundary; retained work and bounded data flow |
 | Desktop shell | Composition, windows, input, dialogs, UI-local state and platform integration | Commands enter domain/application owners; projections return to UI |
 | Storage services | Backup repository, durable multi-step coordination, migration and portable transfer | Shared operation mechanics; authority mutation remains with domain owners |
 | Optional platform services | Steam integration and account-qualified operations | Platform SDK is not the authority for local saves |
@@ -35,7 +35,7 @@ sequenceDiagram
     Owner->>Worker: Qualified request
     Worker->>Store: Read or mutate
     Store-->>Worker: Result / durable outcome
-    Worker-->>Owner: Qualified completion
+    Worker-->>Owner: Result with request identity
     Owner->>Owner: Check current identity and revision
     alt Completion still matches active demand
         Owner->>Owner: Adopt accepted state
@@ -63,8 +63,12 @@ An asynchronous completion is not automatically permission to update the visible
 
 Media uses a shared audio runtime with separate source preparation and playback. The optional continuous Player path prefetches a bounded number of successor decoders and retains processing across natural track boundaries. Playback identity follows consumed PCM, not the speculative next track. The more expensive physical synthesis modes have a separately measured [worker policy](../case-studies/audio-worker-scheduling.md).
 
-Text mods are presentation overlays over canonical semantic IDs, not alternate gameplay. Ordered composition and exact revisions determine which text wins; previews do not consume the live gameplay RNG. Authoring state and installed immutable content have distinct owners. This makes localization and creative presentation independent of game rules.
+**Unified Notebooks.** Reader owns authored notebook entries, including text quotations, images and audio locations. Player owns capture and playback, not a second copy of the note. Playlist and global bookmark views query the Reader index through a dedicated bounded read-only worker. A saved audio point or fragment identifies its file independently of playlist membership. Inline audition has its own playback session on the shared output and does not change the main Player checkpoint. See [the notebook case study](../case-studies/unified-multimedia-notebooks.md).
+
+**Text mods and authoring.** Text mods change presentation over stable semantic IDs, not the numerical rules, random-number sequence or durable gameplay identity. An ordered composition of exact package revisions determines the displayed text, with provenance for the contributing mod. Editable projects and immutable installed content have separate lifecycles. Package preparation verifies content and resources before activation; the live composition changes only after the durable selection is acknowledged. Previews and search projections are isolated from the running game. Invalid drafts may be saved but cannot become active content. See the [Mods and themes gallery](../assets/README.md#mods-and-theme-manager) and [Mod Editor](../assets/README.md#mod-editor).
+
+**Optional platform integration.** Steam is a late-loaded adapter for account-qualified achievements and leaderboard operations. A retained worker owns SDK calls, validates responses against the current request and account, and applies retry/backoff and upload pacing. The deterministic engine and local stores do not depend on Steam. Missing SDK, unavailable client or offline services do not block local play. This is an integration boundary, not a claim of completed platform release.
 
 ## Further reading
 
-[Persistence and concurrency](persistence-and-concurrency.md) explains the invariants that connect these areas. [Architecture evolution](evolution.md) describes how the boundaries emerged over the course of development. The [Timeline storage](../case-studies/timeline-storage-engineering.md) and [legacy reimplementation](../case-studies/deterministic-legacy-reimplementation.md) cases explain two early design drivers. See [all selected case studies](../README.md#selected-case-studies) for further evidence.
+[Persistence and concurrency](persistence-and-concurrency.md) explains the invariants that connect these areas. [Architecture evolution](evolution.md) describes how the boundaries emerged over the course of development. The [Timeline storage](../case-studies/timeline-storage-engineering.md) and [legacy reimplementation](../case-studies/deterministic-legacy-reimplementation.md) cases explain two early design drivers. See [all technical case studies](../README.md#technical-case-studies) for further evidence.

@@ -1,6 +1,6 @@
 # Physical sound modeling: from published equations to a playable instrument
 
-[Portfolio home](../README.md) · [Audio worker scheduling](audio-worker-scheduling.md) · [Product screenshot](../assets/README.md#physical-harmonium)
+[Project overview](../README.md) · [Audio worker scheduling](audio-worker-scheduling.md) · [Product screenshot](../assets/README.md#physical-harmonium)
 
 **Focus:** scientific modeling, dimensional analysis, numerical integration, deterministic calibration, signal processing and bounded product acceptance.
 
@@ -63,4 +63,4 @@ The useful distinction is between implementing a physical hypothesis, satisfying
 - N. Puranik and G. Scavone, *Clamped Bar Model for Free Reeds*, Forum Acusticum 2023. [DOI: 10.61782/fa.2023.0853](https://doi.org/10.61782/fa.2023.0853).
 - N. Puranik and G. Scavone, *Physically inspired signal model for harmonium sound synthesis*, DAFx23, pp. 379–382. [Paper](https://dafx.de/paper-archive/2023/DAFx23_paper_47.pdf). Cited as a distinct signal-model approach, not the source of Airflow Simple's physical integration.
 
-The literature identities and model distinctions come from the retained scientific contract and reviews; numerical results are the project's own historical experiments. This portfolio does not redistribute the papers, solver source or reference recordings. The recorded v4440 and v4447 qualification results were not rerun for this portfolio.
+The literature identities and model distinctions come from the retained scientific contract and reviews; numerical results are the project's own historical experiments. This repository does not redistribute the papers, solver source or reference recordings. The recorded v4440 and v4447 qualification results retain their original experimental scope; they were not rerun for this documentation update.

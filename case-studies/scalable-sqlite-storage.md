@@ -2,7 +2,7 @@
 
 **Focus:** data modeling, query complexity, bounded working sets, integrity verification.
 
-[Portfolio home](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md)
+[Project overview](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md)
 
 ## Problem
 
@@ -43,6 +43,6 @@ The last two document sizes describe the historical fixtures, not a present-day 
 
 ## Results and limitations
 
-The accepted scale gate (internal checkpoint v3916) demonstrated indexed bounded-page behavior and independent metadata mutation under those fixtures. The authored-capacity gate (v3917) demonstrated preservation and streamed verification up to the tested 1 GiB corpus. These are historical, separately accepted native runs, not a fresh rerun on the December 2026 portfolio snapshot.
+The accepted scale gate (internal checkpoint v3916) demonstrated indexed bounded-page behavior and independent metadata mutation under those fixtures. The authored-capacity gate (v3917) demonstrated preservation and streamed verification up to the tested 1 GiB corpus. These are historical, separately accepted native runs, not a fresh rerun on the December 2026 architecture snapshot.
 
 Neither test proves a universal RAM plateau, fixed admission latency, smooth editing of arbitrary documents or a complete native GUI qualification. The engineering result is a more precise execution model with evidence for particular scaling axes, not a claim of unlimited practical performance.

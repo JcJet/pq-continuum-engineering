@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="490" viewBox="0 0 920 490" role="img" aria-labelledby="title desc">
+<title id="title">Timeline lookup latency</title>
+<desc id="desc">v2456 · warm storage fixture · 32-segment SQLite chunks. Point · 1 year: 255; Point · 100 years: 299; Random seek · 1 year: 268; Random seek · 100 years: 384. Synthetic storage horizons; not full simulation or cold-start timings.</desc>
+<rect width="920" height="490" rx="12" fill="#ffffff" stroke="#d5d9de"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#22303e">
+<text x="24" y="33" font-weight="bold" font-size="23">Timeline lookup latency</text>
+<text x="24" y="61" font-size="15" fill="#536271">v2456 · warm storage fixture · 32-segment SQLite chunks</text>
+<path d="M 240.00 100 V 394" stroke="#dfe4ea"/>
+<text x="240.00" y="418" text-anchor="middle" font-size="13" fill="#536271">0</text>
+<path d="M 370.00 100 V 394" stroke="#dfe4ea"/>
+<text x="370.00" y="418" text-anchor="middle" font-size="13" fill="#536271">100</text>
+<path d="M 500.00 100 V 394" stroke="#dfe4ea"/>
+<text x="500.00" y="418" text-anchor="middle" font-size="13" fill="#536271">200</text>
+<path d="M 630.00 100 V 394" stroke="#dfe4ea"/>
+<text x="630.00" y="418" text-anchor="middle" font-size="13" fill="#536271">300</text>
+<path d="M 760.00 100 V 394" stroke="#dfe4ea"/>
+<text x="760.00" y="418" text-anchor="middle" font-size="13" fill="#536271">400</text>
+<text x="226" y="139.0" text-anchor="end" font-size="15">Point · 1 year</text>
+<rect x="240" y="113" width="331.50" height="42" rx="3" fill="#3a638b"/>
+<text x="580.50" y="139.0" font-weight="bold" font-size="15">255</text>
+<text x="226" y="207.0" text-anchor="end" font-size="15">Point · 100 years</text>
+<rect x="240" y="181" width="388.70" height="42" rx="3" fill="#3a638b"/>
+<text x="637.70" y="207.0" font-weight="bold" font-size="15">299</text>
+<text x="226" y="275.0" text-anchor="end" font-size="15">Random seek · 1 year</text>
+<rect x="240" y="249" width="348.40" height="42" rx="3" fill="#3a638b"/>
+<text x="597.40" y="275.0" font-weight="bold" font-size="15">268</text>
+<text x="226" y="343.0" text-anchor="end" font-size="15">Random seek · 100 years</text>
+<rect x="240" y="317" width="499.20" height="42" rx="3" fill="#3a638b"/>
+<text x="748.20" y="343.0" font-weight="bold" font-size="15">384</text>
+<path d="M 240 394 H 825" stroke="#8896a3"/>
+<text x="532.50" y="441" text-anchor="middle" font-size="14">Median latency (µs)</text>
+<text x="24" y="473" font-size="13" fill="#536271">Synthetic storage horizons; not full simulation or cold-start timings.</text>
+</g></svg>

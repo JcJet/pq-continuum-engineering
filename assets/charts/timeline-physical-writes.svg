@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="354" viewBox="0 0 920 354" role="img" aria-labelledby="title desc">
+<title id="title">Physical writes during durable publication</title>
+<desc id="desc">v2971 · Balanced 100-year research workload · same reachable payload. Old policy: 3.506; Combined candidate: 2.789. 20.45% reduction; WAL peak and observed reads increased. See case-study trade-offs.</desc>
+<rect width="920" height="354" rx="12" fill="#ffffff" stroke="#d5d9de"/>
+<g font-family="Arial, Helvetica, sans-serif" fill="#22303e">
+<text x="24" y="33" font-weight="bold" font-size="23">Physical writes during durable publication</text>
+<text x="24" y="61" font-size="15" fill="#536271">v2971 · Balanced 100-year research workload · same reachable payload</text>
+<path d="M 240.00 100 V 258" stroke="#dfe4ea"/>
+<text x="240.00" y="282" text-anchor="middle" font-size="13" fill="#536271">0</text>
+<path d="M 386.25 100 V 258" stroke="#dfe4ea"/>
+<text x="386.25" y="282" text-anchor="middle" font-size="13" fill="#536271">1</text>
+<path d="M 532.50 100 V 258" stroke="#dfe4ea"/>
+<text x="532.50" y="282" text-anchor="middle" font-size="13" fill="#536271">2</text>
+<path d="M 678.75 100 V 258" stroke="#dfe4ea"/>
+<text x="678.75" y="282" text-anchor="middle" font-size="13" fill="#536271">3</text>
+<path d="M 825.00 100 V 258" stroke="#dfe4ea"/>
+<text x="825.00" y="282" text-anchor="middle" font-size="13" fill="#536271">4</text>
+<text x="226" y="139.0" text-anchor="end" font-size="15">Old policy</text>
+<rect x="240" y="113" width="512.75" height="42" rx="3" fill="#3a638b"/>
+<text x="761.75" y="139.0" font-weight="bold" font-size="15">3.506</text>
+<text x="226" y="207.0" text-anchor="end" font-size="15">Combined candidate</text>
+<rect x="240" y="181" width="407.89" height="42" rx="3" fill="#3a638b"/>
+<text x="656.89" y="207.0" font-weight="bold" font-size="15">2.789</text>
+<path d="M 240 258 H 825" stroke="#8896a3"/>
+<text x="532.50" y="305" text-anchor="middle" font-size="14">Physical bytes written (GB)</text>
+<text x="24" y="337" font-size="13" fill="#536271">20.45% reduction; WAL peak and observed reads increased. See case-study trade-offs.</text>
+</g></svg>

@@ -2,7 +2,7 @@
 
 **Focus:** durability, multi-resource consistency, interruption recovery, failure-oriented testing.
 
-[Portfolio home](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md)
+[Project overview](../README.md) · [Persistence and concurrency](../architecture/persistence-and-concurrency.md)
 
 ## Problem
 
